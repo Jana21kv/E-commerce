@@ -1,0 +1,41 @@
+.featured{
+    padding:80px 8%;
+    background:#ffffff;
+}
+
+.featured h2{
+    text-align:center;
+    font-size:38px;
+    color:#111827;
+}
+
+.featured p{
+    text-align:center;
+    color:#6b7280;
+    margin:15px 0 50px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+.view-all{
+    text-align:center;
+    margin-top:40px;
+}
+
+.view-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    font-size:17px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.view-btn:hover{
+    background:#1d4ed8;
+}

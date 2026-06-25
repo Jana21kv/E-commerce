@@ -1,0 +1,84 @@
+.hero{
+    height:85vh;
+
+    background:linear-gradient(
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.5)
+    ),
+    url("../assets/banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero-content{
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    width:700px;
+    margin:auto;
+    line-height:1.6;
+}
+
+.hero-buttons{
+    margin-top:40px;
+}
+
+.shop-btn{
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    margin-right:20px;
+}
+
+.learn-btn{
+
+    background:white;
+
+    color:#111827;
+
+    border:none;
+
+    padding:15px 35px;
+
+    font-size:18px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+.shop-btn:hover{
+
+    background:#1D4ED8;
+}
+
+.learn-btn:hover{
+
+    background:#E5E7EB;
+}
